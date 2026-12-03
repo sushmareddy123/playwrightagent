@@ -1,0 +1,263 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - paragraph [ref=e7]:
+        - text: "Toll Free No. for Enquiries :"
+        - generic [ref=e8]:
+          - link " 1800 599 4788" [ref=e9] [cursor=pointer]:
+            - /url: tel:+18005994788
+          - link [ref=e11] [cursor=pointer]:
+            - /url: https://wa.me/918247619983
+            - generic [aria-hidden] [ref=e12]:  8247619983
+      - generic [ref=e15]:
+        - link "A+" [ref=e16] [cursor=pointer]:
+          - /url: "#"
+        - link "A-" [ref=e17] [cursor=pointer]:
+          - /url: "#"
+        - link "A" [ref=e18] [cursor=pointer]:
+          - /url: "#"
+        - link "A" [ref=e19] [cursor=pointer]:
+          - /url: "#"
+        - link "A" [ref=e20] [cursor=pointer]:
+          - /url: "#"
+    - generic [ref=e22]:
+      - generic:
+        - generic [ref=e23]:
+          - heading "Sri Anumula Revanth Reddy" [level=5] [ref=e24]
+          - heading "Hon’ble Chief Minister of Telangana" [level=6] [ref=e25]
+        - generic [ref=e26]:
+          - img "IGRS Logo" [ref=e27]
+          - img "Telangana Rising Logo" [ref=e28]
+          - link [ref=e29] [cursor=pointer]:
+            - /url: /index.htm
+            - heading "Registration & Stamps Department" [level=1] [ref=e30]
+            - heading "Government of Telangana" [level=2] [ref=e31]
+        - generic [ref=e32]:
+          - heading "Sri Ponguleti Srinivasa Reddy" [level=5] [ref=e33]
+          - heading "Hon’ble Minister for Revenue, Telangana" [level=6] [ref=e34]
+    - navigation [ref=e39]:
+      - list [ref=e41]:
+        - listitem [ref=e42]:
+          - link "Home" [ref=e43] [cursor=pointer]:
+            - /url: /index.htm
+        - listitem [ref=e44]:
+          - link "About Us" [ref=e45] [cursor=pointer]:
+            - /url: /aboutus.htm
+        - listitem [ref=e46]:
+          - link "Organization ..." [ref=e47] [cursor=pointer]:
+            - /url: "#"
+            - text: Organization
+            - generic [ref=e48]: ...
+        - listitem [ref=e49]:
+          - link "Acts&Rules ..." [ref=e50] [cursor=pointer]:
+            - /url: "#"
+            - text: Acts&Rules
+            - generic [ref=e51]: ...
+        - listitem [ref=e52]:
+          - link "FAQ's ..." [ref=e53] [cursor=pointer]:
+            - /url: "#"
+            - text: FAQ's
+            - generic [ref=e54]: ...
+        - listitem [ref=e55]:
+          - link "RTI Act ..." [ref=e56] [cursor=pointer]:
+            - /url: "#"
+            - text: RTI Act
+            - generic [ref=e57]: ...
+        - listitem [ref=e58]:
+          - link "Downloads ..." [ref=e59] [cursor=pointer]:
+            - /url: "#"
+            - text: Downloads
+            - generic [ref=e60]: ...
+        - listitem [ref=e61]:
+          - link "Citizen's Charter" [ref=e62] [cursor=pointer]:
+            - /url: /citizencharter.htm
+        - listitem [ref=e63]:
+          - link "EODB ..." [ref=e64] [cursor=pointer]:
+            - /url: "#"
+            - text: EODB
+            - generic [ref=e65]: ...
+        - listitem [ref=e66]:
+          - link "Login" [ref=e67] [cursor=pointer]:
+            - /url: /auth_login.htm
+  - heading "2026 నవంబర్ 12వ తేదీ నుండి, కోర్ అర్బన్ రీజియన్ (ఇంటిగ్రేటెడ్ గవర్నెన్స్) చట్టం, 2026లోని సెక్షన్ 98 ప్రకారం, ఆస్తికి సంబంధించి చెల్లించవలసిన బకాయిలన్నీ పూర్తిగా చెల్లించే వరకు రిజిస్ట్రేషన్ డాక్యుమెంట్లు విడుదల చేయబడవు. పన్ను అంచనా వేయబడని (PTIN/VLTN నంబర్ లేని) ఆస్తుల విషయంలో, సంబంధిత స్థానిక సంస్థ ఆస్తికి పన్ను అంచనా వేసి, రిజిస్ట్రేషన్ సమయంలో చెల్లించవలసిన బకాయిలను నిర్ణయిస్తుంది." [level=3] [ref=e69]
+  - generic [ref=e71]:
+    - generic:
+      - generic [ref=e72]:
+        - generic [ref=e91]:
+          - heading "Caution" [level=2] [ref=e92]
+          - paragraph [ref=e93]:
+            - strong [ref=e94]: 2026 నవంబర్ 12వ తేదీ నుండి, కోర్ అర్బన్ రీజియన్ (ఇంటిగ్రేటెడ్ గవర్నెన్స్) చట్టం, 2026లోని సెక్షన్ 98 ప్రకారం, ఆస్తికి సంబంధించి చెల్లించవలసిన బకాయిలన్నీ పూర్తిగా చెల్లించే వరకు రిజిస్ట్రేషన్ డాక్యుమెంట్లు విడుదల చేయబడవు. పన్ను అంచనా వేయబడని (PTIN/VLTN నంబర్ లేని) ఆస్తుల విషయంలో, సంబంధిత స్థానిక సంస్థ ఆస్తికి పన్ను అంచనా వేసి, రిజిస్ట్రేషన్ సమయంలో చెల్లించవలసిన బకాయిలను నిర్ణయిస్తుంది.
+            - strong [ref=e95]: With effect from 12th November 2026, as per Section 98 of the Core Urban Region (Integrated Governance) Act, 2026, registered documents shall not be released until all outstanding dues are paid. In respect of unassessed properties (not having PTIN/VLTN number), the Local Body shall assess the property and determine the dues payable at the time of registration.
+        - generic [ref=e97]:
+          - heading "Online Services" [level=2] [ref=e98]
+          - generic [ref=e100]:
+            - link [ref=e102] [cursor=pointer]:
+              - /url: /eStamp_Dashboard.htm
+              - img "houseicon" [ref=e103]
+              - text: e-STAMPS(Payments here for non- registration services; For registration, payments must be made through Pre-Registration Modules.)
+            - generic [ref=e104]:
+              - link [ref=e105] [cursor=pointer]:
+                - /url: https://registration.telangana.gov.in/PDE
+                - img "houseicon" [ref=e106]
+                - text: Pre Registration (with slot booking)
+              - link "Click here for Video Guidance" [ref=e109] [cursor=pointer]:
+                - /url: /Pre_reg_slot_booking_Video.htm
+            - link [ref=e111] [cursor=pointer]:
+              - /url: /UnitRateMV/getDistrictList.htm
+              - img "houseicon" [ref=e112]
+              - text: Market Value Search
+            - link [ref=e114] [cursor=pointer]:
+              - /url: /EncumbranceSearch.htm
+              - img "houseicon" [ref=e115]
+              - text: Encumbrance Search(EC)
+            - link [ref=e117] [cursor=pointer]:
+              - /url: /certifiedCopy.htm
+              - img "houseicon" [ref=e118]
+              - text: Certified Copy
+        - generic [ref=e121]:
+          - heading "Browse" [level=2] [ref=e122]
+          - generic [ref=e124]:
+            - link [ref=e126] [cursor=pointer]:
+              - /url: /propertyRegistration.htm
+              - img "houseicon" [ref=e127]
+              - text: Property Registration
+            - link [ref=e129] [cursor=pointer]:
+              - /url: /openProhibitedProperties.htm
+              - img "houseicon" [ref=e130]
+              - text: Prohibited Property
+            - link [ref=e132] [cursor=pointer]:
+              - /url: /marriageRegistration.htm
+              - img "houseicon" [ref=e133]
+              - text: Marriage Registration
+            - generic [ref=e134]:
+              - link [ref=e135] [cursor=pointer]:
+                - /url: https://registration.telangana.gov.in//BUILDER
+                - img "houseicon" [ref=e136]
+                - paragraph [ref=e137]: Builders & Developers (For Group Registration)
+              - link "Click here for Video Guidance" [ref=e141] [cursor=pointer]:
+                - /url: /Builder_Developers_Video.htm
+            - link [ref=e143] [cursor=pointer]:
+              - /url: /societyRegistration.htm
+              - img "houseicon" [ref=e144]
+              - text: Society Registration
+            - link [ref=e146] [cursor=pointer]:
+              - /url: /firmRegistration.htm
+              - img "houseicon" [ref=e147]
+              - text: Firm Registration
+            - link [ref=e149] [cursor=pointer]:
+              - /url: /onlineTChit.htm
+              - img "houseicon" [ref=e150]
+              - text: Registered Chit Funds Information
+            - link [ref=e152] [cursor=pointer]:
+              - /url: /stampNotaryFranking.htm
+              - img "houseicon" [ref=e153]
+              - text: Stamp Vendors / Notaries / Franking Machine
+            - link [ref=e155] [cursor=pointer]:
+              - /url: /dashboard.htm
+              - img "houseicon" [ref=e156]
+              - text: Dashboards
+            - link [ref=e158] [cursor=pointer]:
+              - /url: /departmentUsers.htm
+              - img "houseicon" [ref=e159]
+              - text: Department Users
+            - link [ref=e161] [cursor=pointer]:
+              - /url: /feedback.htm
+              - img "houseicon" [ref=e162]
+              - text: Feedback / Contact Us
+            - link [ref=e164] [cursor=pointer]:
+              - /url: https://notary.igrs.telangana.gov.in/
+              - img "houseicon" [ref=e165]
+              - text: Notary Portal
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - heading "FY" [level=2] [ref=e170]
+            - heading "As on" [level=6] [ref=e171]
+            - heading "(Non-Agriculture)" [level=4] [ref=e172]
+          - generic [ref=e174]:
+            - heading [level=2] [ref=e176]
+            - heading "Document Registrations" [level=5] [ref=e178]
+        - generic [ref=e179]:
+          - heading "Ready Reckoner(Stamp,TD, RF)" [level=3] [ref=e181]
+          - generic [ref=e182]:
+            - generic [ref=e184]:
+              - generic [ref=e186]:
+                - generic [ref=e187]:
+                  - generic [ref=e188]: Deed Name
+                  - combobox [ref=e189]:
+                    - option "--Select Deed--" [selected]
+                    - option "Sale"
+                    - option "Gift"
+                    - option "Settlement"
+                    - option "Mortgage"
+                    - option "General Power of Attorney"
+                    - option "Special Power of Attorney"
+                    - option "Exchange"
+                    - option "Partition"
+                    - option "Will"
+                    - option "Lease"
+                - generic [ref=e190]:
+                  - generic [ref=e191]: Document Name
+                  - combobox [ref=e192]:
+                    - option "--Select Document--" [selected]
+              - generic [ref=e193]:
+                - strong [ref=e195]: Select a Document
+                - table [ref=e196]:
+                  - rowgroup [ref=e197]:
+                    - row [ref=e198]:
+                      - cell "Stamp Duty" [ref=e199]
+                      - cell "0.0%" [ref=e200]
+                    - row [ref=e203]:
+                      - cell "Transfer Duty" [ref=e204]
+                      - cell "0.0%" [ref=e205]
+                    - row [ref=e208]:
+                      - cell "Registration Fee" [ref=e209]
+                      - cell "0.0%" [ref=e210]
+                    - row [ref=e213]:
+                      - cell "Chargeable Value" [ref=e214]
+                      - cell "NA" [ref=e215]
+            - generic [ref=e217]:
+              - text: For all other documents, you may find
+              - list [ref=e218]:
+                - listitem [ref=e219]:
+                  - text: "Registration Fee details here:"
+                  - link "Click here" [ref=e220] [cursor=pointer]:
+                    - /url: /FeesRevision.htm
+                - listitem [ref=e221]:
+                  - text: "Stamp Duty details here:"
+                  - link "G.O.Ms.No.59, dt:20.07.2021" [ref=e222] [cursor=pointer]:
+                    - /url: /GO_MSNo_59.htm
+        - generic [ref=e224]:
+          - heading "Prohibition Grievances" [level=2] [ref=e225]
+          - list [ref=e227]:
+            - listitem [ref=e228]:
+              - img "New" [ref=e229]
+            - listitem [ref=e230]:
+              - link "Click here to Check Status" [ref=e231] [cursor=pointer]:
+                - /url: /helpDesk/SearchGrievanceStatus.htm
+        - heading "News & Events" [level=2] [ref=e233]
+        - link [ref=e236] [cursor=pointer]:
+          - /url: https://wa.me/918247623578
+          - heading "WhatsApp Chatbot Medha @ 82476 23578" [level=5] [ref=e238]: WhatsAppChatbot Medha@ 82476 23578
+        - paragraph [ref=e239]:
+          - button "Click here" [ref=e240] [cursor=pointer]
+          - text: for video on Chatbot Medha
+        - link [ref=e242] [cursor=pointer]:
+          - /url: /contactUs.htm
+          - heading "CONTACT US" [level=2] [ref=e243]
+          - img "Contact us image" [ref=e244]
+          - text: Know YourOffice/Officer
+        - link [ref=e246] [cursor=pointer]:
+          - /url: /T_app_Videos.htm
+          - img "Contact us image" [ref=e247]
+          - heading "Video Guidelines on T-Registration Mobile App" [level=4] [ref=e248]: Video Guidelines on T-RegistrationMobile App
+        - link [ref=e250] [cursor=pointer]:
+          - /url: /DutyFeeCalculator.htm
+          - img "Duty Fee Icon" [ref=e251]
+          - heading "Duty Fee Calculator" [level=3] [ref=e252]: Duty FeeCalculator
+  - generic [ref=e254]:
+    - paragraph [ref=e256]: The information provided online is updated, and no physical visit is required. Copyright © All rights reserved with Registration & Stamps Dept, Government of Telangana
+    - paragraph [ref=e258]:
+      - text: Designed and Developed By
+      - link [ref=e259] [cursor=pointer]:
+        - /url: https://ts.nic.in/
